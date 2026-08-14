@@ -44,12 +44,12 @@ Ideas I'm planning to build once the foundation above is in place. These aren't 
 
 ```
 Python-Journey/
-├── 01_Python_Foundations_Elzero/   (course complete — 18 files total)
-│   ├── Batch-1-Basics/            → uploaded (5 files)
-│   ├── Batch-2-Loops_Functions/   → uploaded (6 files)
-│   └── Batch-3-Advanced_OOP_DB/   → uploaded (7 files)
-├── 02_CS50_Harvard/               (not started)
-├── 03_Capstone_Projects/          (not started)
+├── 01_Basics_And_Control_Flow/        → uploaded (Batch 1)
+├── 02_Loops_And_Functions/            → uploaded (Batch 2)
+├── 03_Advanced_OOP_And_Databases/     → uploaded (Batch 3)
+│
+├── 02_CS50_Harvard_Notes/             → (Note: Actual problem set codes are automatically pushed to Harvard's official `me50` repository via `submit50`. Any personal notes or final milestone projects will be linked here.)
+├── 03_Capstone_Projects/              (Planned)
 └── README.md
 ```
 
