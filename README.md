@@ -56,12 +56,12 @@ Python-Journey/
 ## Progress Log
 
 | Date | Update |
-|---|---|
-| 2026-07-28 | Uploaded Batch 1 (5 files, Basics_And_Control_Flow) from the Elzero track |
-| 2026-07-28 | Finished Elzero Web School's Python course in full — 152/152 videos, 18 files total across three batches |
-| 2026-07-29 | Published this README and Uploaded Batch 2 (6 files, Loops_And_Functions ) ,uploaded Batch 3 (7 files, Advanced_OOP_And_Databases)
-
-*This section grows over time. Every time a new batch or track goes live, a line gets added here.*
+| :--- | :--- |
+| 2026-07-28 | Uploaded Batch 1 (5 files, Basics_And_Control_Flow) from the Elzero track. |
+| 2026-07-28 | Finished Elzero Web School's Python course in full — 152/152 videos. |
+| 2026-07-29 | Published this README, Uploaded Batch 2 and Batch 3. |
+| **2026-08-05** | **Started Harvard's CS50P (Introduction to Programming with Python).** |
+| **2026-08-14** | **Completed Weeks 0, 1, and 2 of CS50P (15 problem sets passed). Currently working on Week 3 (Exceptions).** |
 
 ## Tech Stack
 
