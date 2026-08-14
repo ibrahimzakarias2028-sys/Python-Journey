@@ -19,10 +19,10 @@ Foundation first, depth second. I'd rather build that base properly than rush ah
 ## Learning Roadmap
 
 | Track | Status | Focus |
-|---|---|---|
-| `01_Python_Foundations_Elzero` | Completed — 152/152 videos (100%) | Core syntax, logic, and fundamentals |
-| `02_C50_Harvard` | Up Next | Starting now that the Elzero course is finished |
-| `03_Capstone_Projects` | Planned | Applying Python to real STEM-school project work |
+| :--- | :--- | :--- |
+| `01_Python_Foundations_Elzero` | Completed (100%) | Core syntax, logic, and fundamentals |
+| `02_CS50P_Harvard` | **In Progress (Week 3)** | Academic depth, algorithmic thinking, and problem-solving |
+| `03_Capstone_Projects` | Planned | Applying Python to real project work |
 
 ## Goals
 
