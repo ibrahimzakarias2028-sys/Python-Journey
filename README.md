@@ -21,7 +21,7 @@ Foundation first, depth second. I'd rather build that base properly than rush ah
 | Track | Status | Focus |
 | :--- | :--- | :--- |
 | `01_Python_Foundations_Elzero` | Completed (100%) | Core syntax, logic, and fundamentals |
-| `02_CS50P_Harvard` | **In Progress (Week 3)** | Academic depth, algorithmic thinking, and problem-solving |
+| `02_CS50P_Harvard` | **In Progress (Week 4)** | Academic depth, algorithmic thinking, and problem-solving |
 | `03_Capstone_Projects` | Planned | Applying Python to real project work |
 
 ## Goals
@@ -60,8 +60,9 @@ Python-Journey/
 | 2026-07-28 | Uploaded Batch 1 (5 files, Basics_And_Control_Flow) from the Elzero track. |
 | 2026-07-28 | Finished Elzero Web School's Python course in full — 152/152 videos. |
 | 2026-07-29 | Published this README, Uploaded Batch 2 and Batch 3. |
-| **2026-08-05** | **Started Harvard's CS50P (Introduction to Programming with Python).** |
-| **2026-08-14** | **Completed Weeks 0, 1, and 2 of CS50P (15 problem sets passed). Currently working on Week 3 (Exceptions).** |
+| 2026-08-05 | Started Harvard's CS50P (Introduction to Programming with Python). |
+| 2026-08-14 | Completed Weeks 0, 1, and 2 of CS50P (15 problem sets passed). Currently working on Week 3 (Exceptions). |
+| **2026-08-15** | **Completed Week 3 of CS50P (Exceptions). Currently starting Week 4 (Libraries).** |
 
 ## Tech Stack
 
