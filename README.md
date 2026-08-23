@@ -21,7 +21,7 @@ Foundation first, depth second. I'd rather build that base properly than rush ah
 | Track | Status | Focus |
 | :--- | :--- | :--- |
 | `01_Python_Foundations_Elzero` | Completed (100%) | Core syntax, logic, and fundamentals |
-| `02_CS50P_Harvard` | **In Progress (Week 7)** | Academic depth, algorithmic thinking, and problem-solving |
+| `02_CS50P_Harvard` | **In Progress (Week 8)** | Academic depth, algorithmic thinking, and problem-solving |
 | `03_Capstone_Projects` | Planned | Applying Python to real project work |
 
 ## Goals
@@ -65,7 +65,8 @@ Python-Journey/
 | 2026-08-15 | Completed Week 3 of CS50P (Exceptions). Currently starting Week 4 (Libraries). |
 | 2026-08-18 | Completed Week 4 of CS50P (Libraries) and Week 5 (Unit Tests). |
 | 2026-08-19 | Started Week 6 of CS50P (File I/O). |
-| **2026-08-21** | **Completed Week 6 of CS50P (File I/O). Watched Week 7 lecture (Regular Expressions).** |
+| 2026-08-21 | Completed Week 6 of CS50P (File I/O). Watched Week 7 lecture (Regular Expressions). |
+| **2026-08-23** | **Completed Week 7 of CS50P (Regular Expressions). Currently watching Week 8 lecture (Object-Oriented Programming).** |
 
 ## Tech Stack
 
